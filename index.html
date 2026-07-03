@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Die KI-Revolution — Wie weit wird die Zukunft durch KI beeinflusst?</title>
+  <meta name="description" content="Eine Aufklärungs-Website über die KI-Revolution: Gesundheitswesen, Wissenschaft & Forschung, Raumfahrt, Risiken – mit Grafiken, Daten und Quellen. Von Michl Jülich & Leo Lin, PMHS Balingen." />
+  <meta name="author" content="Michl Jülich & Leo Lin" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='6' fill='%2337e1ff'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+
+  <!-- ============================================================ NAV -->
+  <nav class="nav" id="nav">
+    <a href="#top" class="brand">
+      <span class="dot"></span>
+      <span>KI&nbsp;Revolution <small>TG&nbsp;11/4</small></span>
+    </a>
+    <div class="nav-links">
+      <a href="#grundlagen">Grundlagen</a>
+      <a href="#gesundheit">Gesundheit</a>
+      <a href="#wissenschaft">Wissenschaft</a>
+      <a href="#raumfahrt">Raumfahrt</a>
+      <a href="#risiken">Risiken</a>
+      <a href="#quellen">Quellen</a>
+      <button class="theme-btn" id="themeBtn" aria-label="Design wechseln" title="Hell / Dunkel">◐</button>
+    </div>
+  </nav>
+
+  <!-- =========================================================== HERO -->
+  <header class="hero" id="top">
+    <svg class="hero-net" id="heroNet" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+    <div class="hero-inner wrap">
+      <div class="tag"><span class="dot"></span> Die vierte technologische Revolution</div>
+      <h1>Die <span class="grad">KI-Revolution</span></h1>
+      <p class="sub">Wie weit wird die Zukunft durch Künstliche Intelligenz beeinflusst?</p>
+      <div class="hero-cta">
+        <a href="#grundlagen" class="btn primary">Revolution erkunden →</a>
+        <a href="#quellen" class="btn">Quellen ansehen</a>
+      </div>
+      <p class="authors">Michl Jülich · Leo Lin — PMHS Balingen · TG 11/4 GGK</p>
+    </div>
+    <div class="scroll-hint">Scrollen<span></span></div>
+  </header>
+
+  <main>
+    <!-- ===================================================== GRUNDLAGEN -->
+    <section id="grundlagen">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">01 · Grundlagen</p>
+          <h2>Was ist eine technologische Revolution?</h2>
+          <p class="lead">
+            Eine Phase rasanten technologischen Fortschritts, in der durchgreifende Innovationen
+            etablierte Technologien ersetzen und einen tiefgreifenden, abrupten Wandel in
+            Wirtschaft, Gesellschaft und Alltag auslösen.
+          </p>
+        </div>
+
+        <div class="reveal d1">
+          <h3 style="margin-bottom:6px;">Historische Einordnung</h3>
+          <p class="lead" style="font-size:1rem;margin-bottom:8px;">
+            Die Künstliche Intelligenz gilt als die <strong style="color:var(--text)">vierte große
+            technologische Revolution</strong> der Menschheitsgeschichte — sie automatisiert nicht
+            mehr nur die Muskel-, sondern erstmals die Denkarbeit.
+          </p>
+          <span class="src">Quelle: World Economic Forum — K. Schwab, <a href="https://www.weforum.org/agenda/2016/01/the-fourth-industrial-revolution-what-it-means-and-how-to-respond/" target="_blank" rel="noopener">The Fourth Industrial Revolution (2016)</a></span>
+
+          <div class="timeline" id="timeline">
+            <div class="tl-track"><div class="fill" id="tlFill"></div></div>
+            <div class="tl-row">
+              <div class="tl-item">
+                <div class="tl-node"></div>
+                <div><span class="yr">≈ 1784</span><h4>Dampfmaschine</h4><p>Mechanisierung von Produktion &amp; Transport.</p><span class="rev">REV 1.0</span></div>
+              </div>
+              <div class="tl-item">
+                <div class="tl-node"></div>
+                <div><span class="yr">≈ 1870</span><h4>Elektrizität</h4><p>Fließband &amp; industrielle Massenproduktion.</p><span class="rev">REV 2.0</span></div>
+              </div>
+              <div class="tl-item">
+                <div class="tl-node"></div>
+                <div><span class="yr">≈ 1969</span><h4>Computer</h4><p>Elektronik, Digitalisierung &amp; Automatisierung.</p><span class="rev">REV 3.0</span></div>
+              </div>
+              <div class="tl-item on">
+                <div class="tl-node"></div>
+                <div><span class="yr">Heute</span><h4>Künstliche Intelligenz</h4><p>Lernende, autonome Systeme &amp; Automatisierung des Denkens.</p><span class="rev">REV 4.0</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================== GESUNDHEIT -->
+    <section id="gesundheit">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">02 · Gesundheitswesen</p>
+          <h2>KI transformiert die Medizin</h2>
+          <p class="lead">
+            Von der Prävention über die Diagnose bis zur Behandlung und Nachsorge — Künstliche
+            Intelligenz verändert das Gesundheitswesen grundlegend.
+          </p>
+        </div>
+
+        <div class="grid c3">
+          <article class="card reveal d1">
+            <div class="ic">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="21" cy="21" r="12"/><path d="M30 30l9 9"/><path d="M21 15v12M15 21h12"/></svg>
+            </div>
+            <h3>Diagnose &amp; Früherkennung</h3>
+            <p>KI-Systeme analysieren medizinische Bilder — Röntgen, MRT und CT — und übertreffen
+            menschliche Ärzte in manchen Bereichen bereits an Präzision. Krebs, Herz- und
+            neurologische Erkrankungen werden durch feinste Muster früh erkannt.</p>
+          </article>
+          <article class="card reveal d2">
+            <div class="ic">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M24 42s-13-8.5-13-20a8 8 0 0116 0 8 8 0 0116 0c0 11.5-13 20-13 20z" opacity=".35"/><path d="M14 24h6l3-7 4 14 3-7h4"/></svg>
+            </div>
+            <h3>Personalisierte Therapie</h3>
+            <p>Auf Basis von Genomprofil, Lebensstildaten und Krankengeschichte erstellt KI
+            maßgeschneiderte Therapiepläne für jeden einzelnen Patienten — und minimiert dabei
+            unerwünschte Nebenwirkungen.</p>
+          </article>
+          <article class="card reveal d3">
+            <div class="ic">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6h12M20 6v9l-9 16a5 5 0 004.5 7h17a5 5 0 004.5-7l-9-16V6"/><path d="M15 30h18"/><circle cx="22" cy="35" r="1.4" fill="currentColor"/><circle cx="28" cy="33" r="1.4" fill="currentColor"/></svg>
+            </div>
+            <h3>Medikamentenforschung</h3>
+            <p>KI simuliert Millionen von Molekülstrukturen und verkürzt die Wirkstoffentwicklung
+            von Jahren auf Wochen. Bereits heute identifiziert sie Antikörper gegen resistente
+            Keime und Kandidaten für Alzheimer-Medikamente.</p>
+          </article>
+        </div>
+
+        <div class="grid c2" style="margin-top:20px">
+          <article class="card reveal d1">
+            <h3>🤖 KI-Chirurgieroboter</h3>
+            <p>Minimal-invasive Eingriffe mit höchster Präzision — Komplikationsrisiken werden
+            erheblich reduziert.</p>
+          </article>
+          <article class="card reveal d2">
+            <h3>💬 Virtuelle KI-Ärzte</h3>
+            <p>Erstanamnesen, Routinekonsultationen und Medikamentenmanagement — besonders wertvoll
+            in unterversorgten Regionen weltweit.</p>
+          </article>
+        </div>
+
+        <p class="src reveal" style="margin-top:20px">Quelle: McKinsey Global Institute (2023), <a href="https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/the-economic-potential-of-generative-ai-the-next-productivity-frontier" target="_blank" rel="noopener">The economic potential of generative AI</a></p>
+
+        <!-- Forschung / Drug discovery chart -->
+        <div class="split" style="margin-top:clamp(48px,7vw,84px)">
+          <div class="reveal">
+            <p class="eyebrow">02 · Forschung</p>
+            <h2 style="font-size:clamp(1.6rem,3vw,2.3rem)">Von Jahren auf Wochen</h2>
+            <p class="lead" style="font-size:1rem">
+              KI simuliert Molekülstrukturen gleichzeitig, sagt Toxizität voraus und ersetzt
+              zunehmend klassische Vorklinik-Tierversuche. Was früher Jahrzehnte dauerte,
+              geschieht heute in einem Bruchteil der Zeit.
+            </p>
+            <ul class="blist">
+              <li><strong>Toxizitätsvorhersagen</strong> erkennen gefährliche Substanzen, bevor Tierversuche nötig werden.</li>
+              <li><strong>Organ-on-a-Chip</strong> + KI ersetzen klassische Vorklinik-Tests zunehmend.</li>
+              <li><strong>Digitale Zwillinge</strong> von Organismen ermöglichen vollständig virtuelle Medikamententests.</li>
+            </ul>
+            <span class="src" style="margin-top:14px">Quelle: Insilico Medicine (2023), <a href="https://insilico.com" target="_blank" rel="noopener">Generative AI in drug discovery</a></span>
+          </div>
+          <div class="chart-card reveal d1">
+            <h3>Zeit bis zum präklinischen Wirkstoff-Kandidaten</h3>
+            <p class="cap">Klassische Entwicklung vs. KI-gestützt (Insilico Medicine, real gemessen)</p>
+            <div class="chart" id="chartDrug"></div>
+            <div class="legend">
+              <span><i style="background:var(--series-old)"></i> Klassisch</span>
+              <span><i style="background:var(--series-ai)"></i> Mit KI</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stats row -->
+        <div class="stats reveal" style="margin-top:clamp(40px,6vw,64px)">
+          <div class="stat"><div class="num" data-count="10" data-suffix="×">0×</div><div class="lbl">schnellere Wirkstoffentwicklung</div></div>
+          <div class="stat"><div class="num" data-count="90" data-suffix="%">0%</div><div class="lbl">weniger Tierversuche möglich</div></div>
+          <div class="stat"><div class="num" data-count="200" data-suffix=" Mio.">0</div><div class="lbl">entschlüsselte Proteinstrukturen</div></div>
+          <div class="stat"><div class="num">∞</div><div class="lbl">Moleküle simultan analysierbar</div></div>
+        </div>
+        <p class="src reveal" style="margin-top:14px">Kennzahlen: Präsentation „Die KI-Revolution" (2026) · AlphaFold-Wert siehe Abschnitt Wissenschaft</p>
+      </div>
+    </section>
+
+    <!-- =================================================== WISSENSCHAFT -->
+    <section id="wissenschaft">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">03 · Wissenschaft &amp; Forschung</p>
+          <h2>KI als Motor der Entdeckung</h2>
+          <p class="lead">
+            KI wird zur wichtigsten Methode moderner Wissenschaft: Sie erschließt riesige
+            Datenmengen und ermöglicht Durchbrüche, die klassisch Jahrzehnte dauern würden.
+          </p>
+        </div>
+
+        <div class="split rev">
+          <div class="chart-card reveal">
+            <h3>AlphaFold — eine Größenordnung mehr Wissen</h3>
+            <p class="cap">Experimentell bestimmte Proteinstrukturen (seit 1971) vs. KI-Vorhersagen (2022). Logarithmische Skala.</p>
+            <div class="chart" id="chartFold"></div>
+            <div class="legend">
+              <span><i style="background:var(--series-old)"></i> Experimentell (PDB)</span>
+              <span><i style="background:var(--series-ai)"></i> AlphaFold-Vorhersagen</span>
+            </div>
+          </div>
+          <div class="reveal d1">
+            <h3 style="font-size:1.5rem">200 Millionen Proteinstrukturen</h3>
+            <p class="lead" style="font-size:1rem">
+              AlphaFold von DeepMind hat 2022 die 3D-Struktur von über 200&nbsp;Millionen
+              Proteinen vorhergesagt — praktisch alle der Wissenschaft bekannten. Zuvor waren
+              über fünf Jahrzehnte experimenteller Arbeit nötig, um rund 200.000 Strukturen zu
+              bestimmen. 2024 wurde die Leistung mit dem <strong style="color:var(--text)">Nobelpreis
+              für Chemie</strong> ausgezeichnet.
+            </p>
+            <span class="src">Quelle: DeepMind &amp; EMBL-EBI (2022), <a href="https://www.nature.com/articles/s41586-021-03819-2" target="_blank" rel="noopener">AlphaFold — Nature</a></span><br>
+            <span class="src extra-src" style="border-color:var(--border-str)">Zusatz: <a href="https://www.nobelprize.org/prizes/chemistry/2024/summary/" target="_blank" rel="noopener">Nobelpreis Chemie 2024 — nobelprize.org</a></span>
+          </div>
+        </div>
+
+        <div class="grid c2" style="margin-top:clamp(40px,6vw,64px)">
+          <article class="card reveal d1">
+            <div class="ic">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 34c6-10 10-10 16 0s10 10 16 0"/><path d="M6 22c6-10 10-10 16 0s10 10 16 0" opacity=".4"/><circle cx="14" cy="29" r="1.6" fill="currentColor"/><circle cx="30" cy="29" r="1.6" fill="currentColor"/></svg>
+            </div>
+            <h3>Datenauswertung &amp; Mustererkennung</h3>
+            <p>Experimente am CERN oder in der Genomforschung erzeugen Petabytes an Daten — nur
+            KI verwandelt sie in Erkenntnisse. Machine Learning erkennt Zusammenhänge, die dem
+            menschlichen Auge verborgen bleiben, und entdeckte bereits neue Exoplaneten.</p>
+            <span class="src" style="margin-top:12px">Quelle: <a href="https://opendata.cern.ch" target="_blank" rel="noopener">CERN Open Data</a> · <a href="https://www.ncbi.nlm.nih.gov/genome/gdv/" target="_blank" rel="noopener">Genome Data Viewer</a></span>
+          </article>
+          <article class="card reveal d2">
+            <div class="ic">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="4"/><ellipse cx="24" cy="24" rx="20" ry="8"/><ellipse cx="24" cy="24" rx="20" ry="8" transform="rotate(60 24 24)"/><ellipse cx="24" cy="24" rx="20" ry="8" transform="rotate(120 24 24)"/></svg>
+            </div>
+            <h3>Simulation &amp; Modellierung</h3>
+            <p>KI-Simulationen ersetzen teure physische Experimente in Materialwissenschaft,
+            Klimaforschung und Quantenphysik. Klimamodelle werden präziser und sagen
+            Extremwetter besser voraus — AlphaFold liefert Proteinstrukturen in Sekunden.</p>
+            <span class="src" style="margin-top:12px">Quelle: DeepMind (2022), AlphaFold Protein Structure Database</span>
+          </article>
+        </div>
+
+        <!-- 3R Tierversuche -->
+        <div class="split" style="margin-top:clamp(48px,7vw,84px)">
+          <div class="reveal">
+            <p class="eyebrow">03 · Tierversuch-Alternativen</p>
+            <h2 style="font-size:clamp(1.6rem,3vw,2.3rem)">Forschen ohne Leid — das 3R-Prinzip</h2>
+            <p class="lead" style="font-size:1rem">
+              KI-basierte In-silico-Modelle simulieren biologische Prozesse so präzise, dass viele
+              Tierversuche entfallen. Die EU und führende Forschungseinrichtungen setzen diese
+              Alternativmethoden aktiv ein.
+            </p>
+            <ul class="blist">
+              <li><strong>Replace</strong> — Tierversuche durch Modelle ersetzen.</li>
+              <li><strong>Reduce</strong> — Zahl der Versuchstiere verringern.</li>
+              <li><strong>Refine</strong> — Belastung der Tiere minimieren.</li>
+            </ul>
+            <span class="src" style="margin-top:14px">Quelle: EU-Kommission — Directive 2010/63/EU · <a href="https://www.nc3rs.org.uk" target="_blank" rel="noopener">NC3Rs</a></span>
+          </div>
+          <div class="chart-card reveal d1">
+            <h3>Reduktions-Potenzial durch KI-Alternativmethoden</h3>
+            <p class="cap">Projiziertes Potenzial klassischer Vorklinik-Tierversuche</p>
+            <div class="radial-wrap">
+              <svg class="radial" width="180" height="180" viewBox="0 0 180 180" id="radial3R">
+                <defs>
+                  <linearGradient id="gradRad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="var(--accent-2)"/><stop offset="1" stop-color="var(--accent)"/>
+                  </linearGradient>
+                </defs>
+                <circle class="track" cx="90" cy="90" r="74"/>
+                <circle class="val" id="radialVal" cx="90" cy="90" r="74" transform="rotate(-90 90 90)"/>
+                <text class="radial-center" x="90" y="86" text-anchor="middle" font-size="40" fill="var(--text)" id="radialNum">0%</text>
+                <text x="90" y="110" text-anchor="middle" font-size="12" fill="var(--muted)" font-family="var(--font-mono)">weniger Versuche</text>
+              </svg>
+              <div style="flex:1;min-width:180px">
+                <p style="color:var(--text-dim);font-size:0.95rem;margin-top:0">
+                  Langfristiges Ziel ist ein international anerkanntes Validierungsframework, das
+                  KI-basierte, tierversuchsfreie Methoden als gleichwertig anerkennt.
+                </p>
+                <span class="src">Wert: Präsentation „Die KI-Revolution" (2026) · Prinzip: NC3Rs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal" style="margin-top:clamp(40px,6vw,64px)">
+          <h3 style="margin-bottom:6px">KI als Forschungsassistent &amp; Wissensmanager</h3>
+          <div class="grid c3" style="margin-top:16px">
+            <div class="card"><p>Durchsucht und verknüpft <strong style="color:var(--text)">Millionen wissenschaftlicher Publikationen</strong> weltweit und findet übersehene Zusammenhänge zwischen Forschungsfeldern.</p></div>
+            <div class="card"><p><strong style="color:var(--text)">Automatisierte Hypothesen</strong> — neue Forschungsfragen in Minuten statt Monaten. Forschungszyklen verkürzen sich drastisch.</p></div>
+            <div class="card"><p><strong style="color:var(--text)">Sprachbarrieren</strong> in der Wissenschaft werden durch KI-Übersetzung und -Zusammenfassung überwunden.</p></div>
+          </div>
+          <p class="pullquote" style="margin-top:40px">„KI ist das neue Mikroskop — <span class="grad">es macht das Unsichtbare sichtbar.</span>"</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================== RAUMFAHRT -->
+    <section id="raumfahrt">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">03 · Raumfahrt</p>
+          <h2>KI erkundet das Universum</h2>
+          <p class="lead">
+            Von autonomen Rovern bis zur Suche nach außerirdischem Leben — KI verarbeitet die
+            gewaltigen Datenmengen des Kosmos schneller als je zuvor.
+          </p>
+        </div>
+        <div class="grid c4">
+          <article class="card reveal d1">
+            <div class="ic">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="9"/><ellipse cx="24" cy="24" rx="21" ry="8" transform="rotate(-25 24 24)"/></svg>
+            </div>
+            <h3>Exoplaneten &amp; Teleskope</h3>
+            <p>KI analysiert Teleskop- und Satellitendaten automatisch und entdeckt neue
+            Himmelskörper schneller als je zuvor.</p>
+          </article>
+          <article class="card reveal d2">
+            <div class="ic">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="16" width="24" height="14" rx="2"/><circle cx="18" cy="34" r="3"/><circle cx="30" cy="34" r="3"/><path d="M24 16V9M20 9h8"/></svg>
+            </div>
+            <h3>Autonome Mars-Rover</h3>
+            <p>Rover treffen Echtzeit-Entscheidungen ohne Kommunikationsverzögerung zur Erde —
+            dank KI-Bordcomputer.</p>
+          </article>
+          <article class="card reveal d3">
+            <div class="ic">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 40c4-16 20-32 32-32 0 12-16 28-32 32z"/><circle cx="27" cy="21" r="3.5"/><path d="M8 40l6-6"/></svg>
+            </div>
+            <h3>Trajektorienoptimierung</h3>
+            <p>KI reduziert Treibstoffverbrauch und Reisezeit durch präzise Berechnungen —
+            effizienter als klassische Methoden.</p>
+          </article>
+          <article class="card reveal d4">
+            <div class="ic">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6v10M24 32v10M6 24h10M32 24h10"/><circle cx="24" cy="24" r="7"/><path d="M11 11l5 5M37 11l-5 5M11 37l5-5M37 37l-5-5" opacity=".5"/></svg>
+            </div>
+            <h3>SETI — Suche nach Leben</h3>
+            <p>KI filtert riesige Signaldatensätze auf unbekannte Muster und biologische
+            Signaturen im All.</p>
+          </article>
+        </div>
+        <div class="card reveal" style="margin-top:20px;background:linear-gradient(120deg,rgba(108,140,255,.08),transparent)">
+          <p style="margin:0"><strong style="color:var(--text)">+ Digitale Zwillinge</strong> von Raumstationen ermöglichen vorausschauende Wartung und erhöhen die Crew-Sicherheit.</p>
+        </div>
+        <span class="src reveal" style="margin-top:18px">Quelle: <a href="https://exoplanetarchive.ipac.caltech.edu" target="_blank" rel="noopener">NASA Exoplanet Archive</a></span>
+      </div>
+    </section>
+
+    <!-- ===================================================== RISIKEN -->
+    <section id="risiken">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">04 · Kritische Perspektive</p>
+          <h2>KI — Chancen &amp; Risiken</h2>
+          <p class="lead">
+            Jede Revolution hat zwei Seiten. Aufklärung heißt, beide zu kennen — die enormen
+            Chancen ebenso wie die realen Gefahren.
+          </p>
+        </div>
+        <div class="balance">
+          <div class="col-pro reveal d1">
+            <h3><span class="m">✓</span> Chancen</h3>
+            <ul class="clist">
+              <li>Früherkennung von Krankheiten rettet Leben</li>
+              <li>Forschungszyklen werden drastisch verkürzt</li>
+              <li>Unterversorgte Regionen weltweit profitieren</li>
+              <li>Klimamodelle werden präziser</li>
+              <li>Weniger Tierversuche durch In-silico-Methoden</li>
+            </ul>
+          </div>
+          <div class="col-con reveal d2">
+            <h3><span class="m">✕</span> Risiken</h3>
+            <ul class="clist">
+              <li>Jobverlust durch Automatisierung ganzer Branchen</li>
+              <li>Deepfakes &amp; KI-generierte Desinformation</li>
+              <li>Datenschutz &amp; Massenüberwachung</li>
+              <li>KI-Bias: Diskriminierung durch fehlerhafte Daten</li>
+              <li>Abhängigkeit von wenigen Tech-Konzernen</li>
+            </ul>
+          </div>
+        </div>
+        <span class="src reveal" style="margin-top:18px">Quelle: AI Now Institute (2023), <a href="https://ainowinstitute.org" target="_blank" rel="noopener">Annual Report</a></span>
+        <p class="pullquote reveal" style="margin-top:44px">„KI ist ein Werkzeug — ob es nützt oder schadet, <span class="grad">entscheiden wir.</span>"</p>
+      </div>
+    </section>
+
+    <!-- ===================================================== FAZIT -->
+    <section id="fazit">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">05 · Fazit</p>
+          <h2>Die Zukunft ist jetzt</h2>
+        </div>
+        <div class="grid c3">
+          <article class="card reveal d1">
+            <h3>KI rettet Leben</h3>
+            <p>Früherkennung, personalisierte Therapie und KI-Chirurgie transformieren die
+            Medizin grundlegend.</p>
+          </article>
+          <article class="card reveal d2">
+            <h3>KI beschleunigt Wissenschaft</h3>
+            <p>Von AlphaFold bis CERN: Entdeckungen, für die sonst Jahrzehnte nötig waren,
+            geschehen heute.</p>
+          </article>
+          <article class="card reveal d3">
+            <h3>KI öffnet den Kosmos</h3>
+            <p>Autonome Rover, Exoplaneten-KI und SETI-Analyse bringen uns den Sternen näher als
+            je zuvor.</p>
+          </article>
+        </div>
+        <p class="pullquote reveal" style="margin-top:44px">Die KI-Revolution ist keine ferne Möglichkeit — <span class="grad">sie ist bereits in vollem Gange.</span></p>
+      </div>
+    </section>
+
+    <!-- ===================================================== QUELLEN -->
+    <section id="quellen">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Quellenverzeichnis</p>
+          <h2>Quellen &amp; Nachweise</h2>
+          <p class="lead">
+            Alle Angaben dieser Website stützen sich auf die folgenden Quellen. Mit
+            <span style="color:var(--accent-3)">◇</span> markierte Einträge sind ergänzende
+            Zusatzinformationen mit eigenem Nachweis.
+          </p>
+        </div>
+        <div class="sources reveal">
+          <div class="source-row"><span class="topic">Medizin / Diagnostik</span><span class="ref">McKinsey Global Institute (2023): <em>The economic potential of generative AI</em> — <a href="https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/the-economic-potential-of-generative-ai-the-next-productivity-frontier" target="_blank" rel="noopener">mckinsey.com</a></span></div>
+          <div class="source-row"><span class="topic">AlphaFold</span><span class="ref">DeepMind (2022): <em>AlphaFold Protein Structure Database</em> — <a href="https://www.nature.com/articles/s41586-021-03819-2" target="_blank" rel="noopener">nature.com/articles/s41586-021-03819-2</a></span></div>
+          <div class="source-row"><span class="topic">Medikamentenforschung</span><span class="ref">Insilico Medicine (2023): <em>Generative AI in drug discovery</em> — <a href="https://insilico.com" target="_blank" rel="noopener">insilico.com</a></span></div>
+          <div class="source-row"><span class="topic">Tierversuche / 3R</span><span class="ref">EU-Kommission: <em>Directive 2010/63/EU</em>; NC3Rs — <a href="https://www.nc3rs.org.uk" target="_blank" rel="noopener">nc3rs.org.uk</a></span></div>
+          <div class="source-row"><span class="topic">CERN / Daten</span><span class="ref">CERN Open Data — <a href="https://opendata.cern.ch" target="_blank" rel="noopener">opendata.cern.ch</a>; Genome Data Viewer — <a href="https://www.ncbi.nlm.nih.gov" target="_blank" rel="noopener">ncbi.nlm.nih.gov</a></span></div>
+          <div class="source-row"><span class="topic">Exoplaneten</span><span class="ref">NASA Exoplanet Archive — <a href="https://exoplanetarchive.ipac.caltech.edu" target="_blank" rel="noopener">exoplanetarchive.ipac.caltech.edu</a></span></div>
+          <div class="source-row"><span class="topic">Risiken / KI-Bias</span><span class="ref">AI Now Institute (2023): <em>Annual Report</em> — <a href="https://ainowinstitute.org" target="_blank" rel="noopener">ainowinstitute.org</a></span></div>
+          <div class="source-row"><span class="topic">Allgemein</span><span class="ref">Bundesministerium für Bildung und Forschung: <em>KI-Strategie 2020</em> — <a href="https://www.bmbf.de" target="_blank" rel="noopener">bmbf.de</a></span></div>
+          <div class="source-row extra"><span class="topic">◇ Vierte Revolution</span><span class="ref">World Economic Forum — K. Schwab (2016): <em>The Fourth Industrial Revolution</em> — <a href="https://www.weforum.org/agenda/2016/01/the-fourth-industrial-revolution-what-it-means-and-how-to-respond/" target="_blank" rel="noopener">weforum.org</a></span></div>
+          <div class="source-row extra"><span class="topic">◇ Nobelpreis 2024</span><span class="ref">The Nobel Prize in Chemistry 2024 (AlphaFold: Hassabis, Jumper, Baker) — <a href="https://www.nobelprize.org/prizes/chemistry/2024/summary/" target="_blank" rel="noopener">nobelprize.org</a></span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================== FOOTER -->
+  <footer>
+    <div class="wrap foot-grid">
+      <div class="meta">
+        <strong>Die KI-Revolution</strong> — Wie weit wird die Zukunft durch KI beeinflusst?<br>
+        Michl Jülich &amp; Leo Lin · PMHS Balingen · TG 11/4 GGK · 08. Mai 2026
+      </div>
+      <a href="#top" class="btn">↑ Nach oben</a>
+    </div>
+  </footer>
+
+  <div class="tip" id="tip"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>
